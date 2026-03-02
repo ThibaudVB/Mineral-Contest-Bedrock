@@ -1,0 +1,18 @@
+2026-03-02 02:39:22.681 [main] INFO  - Loading server properties...
+2026-03-02 02:39:22.694 [main] INFO  - Selected English (eng) as the base language
+2026-03-02 02:39:22.697 [main] INFO  - Starting Minecraft: BE server version §bv1.26.0§r
+2026-03-02 02:39:24.445 [main] INFO  - Successfully loaded 0 resource packs
+2026-03-02 02:39:24.475 [main] INFO  - Opening server on 0.0.0.0:19132
+2026-03-02 02:39:24.793 [main] INFO  - This server is running Nukkit version §egit-8a1a9f2§f "§b§f" (API 1.1.0)
+2026-03-02 02:39:24.794 [main] INFO  - Nukkit is distributed under the GPL License
+2026-03-02 02:39:24.799 [main] INFO  - Loading MineralContest v1.0.0
+2026-03-02 02:39:25.153 [main] INFO  - Preparing level "§aworld§f"
+2026-03-02 02:39:25.311 [main] INFO  - Preparing level "§anether§f"
+2026-03-02 02:39:25.978 [main] INFO  - Preparing level "§athe_end§f"
+2026-03-02 02:39:25.983 [main] INFO  - Enabling MineralContest v1.0.0
+2026-03-02 02:39:26.009 [main] INFO  - [MineralContest] §a[MineralContest] Le plugin est activé !
+2026-03-02 02:39:26.025 [main] INFO  - Done (3.47s)! For help, type "help" or "?"
+2026-03-02 02:39:33.485 [main] INFO  - §bThibaudVB2847§f[/0:0:0:0:0:0:0:1:51080] logged in with entity id 1 at (world, 6008, 106, 11972)
+2026-03-02 02:39:35.447 [main] INFO  - §7[§a+§7] §eThibaudVB2847 §a a rejoint la partie !
+2026-03-02 02:40:30.683 [main] INFO  - §eThibaudVB2847 left the game
+2026-03-02 02:40:30.684 [main] INFO  - §bThibaudVB2847§f[/0:0:0:0:0:0:0:1:51080] logged out due to Disconnected from Server
